@@ -162,7 +162,7 @@ export const education = {
   course: { pt: "Bacharelado em Engenharia da Computação", en: "Bachelor of Computer Engineering" } as L,
   school: "Faculdade Impacta",
   site: "https://www.impacta.edu.br",
-  until: { pt: "Formatura em 2027", en: "Graduating 2027" } as L,
+  until: { pt: "Concluído em 2026", en: "Completed 2026" } as L,
   languages: [
     { pt: "Português, nativo", en: "Portuguese, native" },
     { pt: "Inglês avançado (leitura, escrita e documentação técnica)", en: "Advanced English (reading, writing, technical documentation)" },

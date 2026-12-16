@@ -104,7 +104,7 @@ export const cv = {
       ],
     ],
     languages: "Portuguese (native), English (advanced: reading, writing, technical documentation)",
-    education: "B.Sc. Computer Engineering, Impacta Tecnologia (expected 2027)",
+    education: "B.Sc. Computer Engineering, Impacta Tecnologia (2026)",
   },
 
   pt: {
@@ -194,6 +194,6 @@ export const cv = {
       ],
     ],
     languages: "Português (nativo), Inglês (avançado: leitura, escrita e documentação técnica)",
-    education: "Bacharelado em Engenharia da Computação, Impacta Tecnologia (previsão 2027)",
+    education: "Bacharelado em Engenharia da Computação, Impacta Tecnologia (2026)",
   },
 };
