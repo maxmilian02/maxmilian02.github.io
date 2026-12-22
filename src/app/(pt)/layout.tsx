@@ -7,7 +7,7 @@ import "../globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${profile.name} · ${ui.role.pt}`, template: `%s · ${profile.name}` },
-  description: ui.thesis.pt,
+  description: ui.metaDescription.pt,
   authors: [{ name: profile.name, url: profile.github }],
   alternates: { canonical: "/", languages: { "pt-BR": "/", en: "/en/" } },
   openGraph: { type: "website", locale: "pt_BR", siteName: profile.name, url: "/", images: [{ url: "/og.png", width: 1200, height: 630 }] },

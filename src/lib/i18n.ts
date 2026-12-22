@@ -33,6 +33,11 @@ export const ui = {
     pt: "Disponível para contratos remotos e vagas fixas",
     en: "Available for remote contracts and full-time roles",
   },
+  /** Descrição para busca e cartões de link; o Google corta perto de 160 caracteres. */
+  metaDescription: {
+    pt: "Engenheiro backend Python com 4 anos em produção: integrações, robôs e ferramentas internas que tiram trabalho manual de equipes de operação.",
+    en: "Python backend engineer with 4 years in production: integrations, bots and internal tools that take manual work off operations teams.",
+  },
   thesis: {
     pt: "Há quatro anos escrevo em Python as integrações, os robôs e as ferramentas internas que tiram trabalho manual de equipes de operação. O trabalho mais recente foi na Netbiis; antes, numa corretora de benefícios e numa corretora de seguros.",
     en: "For four years I've written the Python integrations, bots and internal tools that take manual work off operations teams. Most recently at Netbiis; before that, for a benefits brokerage and an insurance brokerage.",
