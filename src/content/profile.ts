@@ -37,9 +37,9 @@ export interface Job {
 export const experience: Job[] = [
   {
     id: "independent",
-    org: { pt: "Desenvolvedor independente", en: "Independent developer" },
+    org: { pt: "Engenheiro Backend, produtos próprios (MaxTools Radio, cnabkit)", en: "Backend Engineer, own products (MaxTools Radio, cnabkit)" },
     links: [{ label: "github.com/maxmilian02/cnabkit", href: "https://github.com/maxmilian02/cnabkit" }],
-    role: { pt: "Produtos próprios e código aberto", en: "Own products and open source" },
+    role: { pt: "Código aberto e infraestrutura própria", en: "Open source and self-managed infrastructure" },
     from: "2026-07",
     to: "now",
     where: { pt: "Remoto", en: "Remote" },

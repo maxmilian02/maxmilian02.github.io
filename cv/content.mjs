@@ -42,8 +42,8 @@ export const cv = {
     ],
     jobs: [
       {
-        role: "Independent Developer",
-        org: "Own products and open source",
+        role: "Backend Engineer, own products (MaxTools Radio, cnabkit)",
+        org: "Open source and self-managed infrastructure",
         when: "Jul 2026 – Present",
         where: "Remote",
         points: [
@@ -132,8 +132,8 @@ export const cv = {
     ],
     jobs: [
       {
-        role: "Desenvolvedor Independente",
-        org: "Produtos próprios e código aberto",
+        role: "Engenheiro Backend, produtos próprios (MaxTools Radio, cnabkit)",
+        org: "Código aberto e infraestrutura própria",
         when: "jul 2026 – hoje",
         where: "Remoto",
         points: [
