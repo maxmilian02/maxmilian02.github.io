@@ -170,7 +170,11 @@ export function HomePage({ lang }: { lang: Lang }) {
                   .map((p, i) => (
                     <span key={p.slug}>
                       {i > 0 && ", "}
-                      <Link href={paths.project(lang, p.slug)}>{projectTitle(p, lang)}</Link>
+                      {p.caseStudy ? (
+                        <Link href={paths.project(lang, p.slug)}>{projectTitle(p, lang)}</Link>
+                      ) : (
+                        projectTitle(p, lang)
+                      )}
                     </span>
                   ))}
               </p>
@@ -233,7 +237,7 @@ export function HomePage({ lang }: { lang: Lang }) {
                 <p className="job-links">
                   {j.slugs?.map((slug) => {
                     const p = getProject(slug);
-                    return p ? (
+                    return p?.caseStudy ? (
                       <Link key={slug} href={paths.project(lang, slug)}>
                         {ui.related[lang]}: {projectTitle(p, lang)} <ArrowRight size={14} aria-hidden />
                       </Link>
