@@ -479,8 +479,8 @@ export const projects: Project[] = [
       en: "Client HG7 (insurance brokerage) and two companies with the same owner, another brokerage and a clinic: part-time from 2023, alongside the internship, then backend consulting in 2024. Credentials and financial data omitted.",
     },
     tagline: {
-      pt: "Importação e conciliação de extratos bancários OFX em três gerações, conciliação de comissões contra o ERP da corretora e integrações entre CRM, telefonia e Power BI.",
-      en: "Bank statement (OFX) import and reconciliation across three generations, commission reconciliation against the brokerage ERP, and integrations between CRM, telephony and Power BI.",
+      pt: "Conciliação de extratos OFX em três gerações, conciliação de comissões contra o ERP da corretora e integrações entre CRM, telefonia e Power BI.",
+      en: "OFX bank statement reconciliation across three generations, commission matching against the brokerage ERP, and CRM, telephony and Power BI integrations.",
     },
     metrics: [
       { value: "448", label: { pt: "regras de classificação de históricos (eram 89 na 2ª geração)", en: "memo classification rules (up from 89 in the 2nd generation)" } },
